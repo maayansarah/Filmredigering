@@ -84,3 +84,34 @@ footer {
   margin-bottom: 1.25rem;
   font-size: 1rem;
 }
+
+/* videobakgrund */
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#myBtn {
+  width: 160px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 1rem;
+  color: #f5f1e8;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid #c89d7c;
+  border-radius: 6px;
+  background-color: rgba(22, 21, 19, 0.8);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#myBtn:hover {
+  background-color: #c89d7c;
+  color: #161513;
+}

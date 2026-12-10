@@ -42,6 +42,7 @@ h2 {
 h1 {
   font-size: clamp(2.2rem, 4vw, 3.5rem);
   margin-bottom: 1.5rem;
+  text-align: center;
 }
 
 h2 {
@@ -66,12 +67,23 @@ section {
   border-radius: 8px;
   margin-top: 2rem;
   border: 1px solid #2b2824;
+  column-count: 2;
+  column-gap: 3rem;
+}
+
+section h2 {
+  column-span: all;
+  margin-bottom: 3rem;
+}
+
+section h3:first-of-type {
+  margin-top: 0;
 }
 
 main {
-  max-width: 680px;
   margin: 3.5rem auto 5rem;
   padding: 0 1.5rem;
+  max-width: 65rem;
 }
 
 main p {
@@ -99,14 +111,14 @@ footer {
 #myBtn {
   width: 160px;
   font-family: "Plus Jakarta Sans", sans-serif;
-  font-size: 1rem;
+  font-size: 0.8rem;
   color: #f5f1e8;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 0.75rem 1.25rem;
+  padding: 0.5rem 1.25rem;
   border: 1px solid #c89d7c;
   border-radius: 6px;
-  background-color: rgba(22, 21, 19, 0.8);
+  background-color: rgba(22, 21, 19, 0.65);
   cursor: pointer;
   transition: all 0.3s ease;
 }
@@ -114,4 +126,43 @@ footer {
 #myBtn:hover {
   background-color: #c89d7c;
   color: #161513;
+}
+
+/* Helskärms-header över videon */
+.hero-header {
+  min-height: 77vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  padding-bottom: 4rem;
+}
+
+.hero-center {
+  margin: auto;
+  padding: 0 1.5rem;
+}
+
+/* textrutan */
+body:has(#myVideo) section {
+  background-color: rgba(22, 21, 19, 0.65);
+  border: 1px solid rgba(245, 241, 232, 0.12);
+}
+
+section a {
+  color: #c89d7c;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+section a:hover {
+  color: #f5f1e8;
+}
+
+section code {
+  background-color: rgba(245, 241, 232, 0.08);
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  color: #f5f1e8;
 }

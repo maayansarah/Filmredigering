@@ -18,7 +18,7 @@
 </head>
 
 <body>
-    <header>
+    <header class="hero-header">
 
         <nav>
             <ul>
@@ -27,25 +27,64 @@
 
             </ul>
         </nav>
-    </header>
 
-    <video autoplay muted loop id="myVideo">
-        <source src="background.mp4" type="video/mp4">
-    </video>
-
-    <main>
-        <h1>
-            Laboration 3.2 - Videobakgrund
-        </h1>
-
-        <div class="content">
-            <h2>Om arbetet</h2>
-            <p>Lorem ipsum...</p>
+        <div class="hero-center">
+            <h1>
+                Laboration 3.2 - Videobakgrund
+            </h1>
 
             <button id="myBtn" onclick="myFunction()">Pause</button>
         </div>
 
+    </header>
 
+    <video autoplay muted loop playsinline poster="thumbnail.jpg" id="myVideo">
+        <source src="background.mp4" type="video/mp4">
+    </video>
+
+    <main>
+        <section>
+            <h2>Om videobakgrunden</h2>
+
+            <h3>Filmning och redigering</h3>
+            <p>
+                Videobakgrunden är baserad på eget material som jag har spelat in hemma med fokus på akvarellmåleri, där
+                färg, vatten och penseldrag fångats i närbild. Jag har filmat med en Canon 80D kamera i 50 fps och
+                använt en
+                gorilla pod för stabilisering av närbilder. Klippen har satts samman till en lugn, stämningsfull
+                sekvens i Adobe Premiere Pro med hårda klipp för att skapa ett naturligt tempo utan att störa innehållet
+                på sidan.
+            </p>
+
+            <h3>Videoformat och optimering</h3>
+            <p>
+                Videon har exporterats i MP4-format med videocodecen H.264 i Full HD-upplösning (1080p) och utan
+                ljudspår. För att hålla filstorleken så liten som möjligt utan märkbar kvalitetsförlust har videon
+                komprimerats med låg bitrate (VBR 2-pass), vilket gör att den laddar snabbt i webbläsaren. Under
+                redigeringen använde jag mig av proxies (lågupplösta arbetskopior) för att få ett
+                smidigare och snabbare arbetsflöde på tidslinjen, innan slutprodukten exporterades ut i full
+                kvalitet. Filstorleken landade slutligen på 7,1 MB.
+            </p>
+
+            <h3>Teknik med HTML och CSS</h3>
+            <p>
+                Som grund för implementationen har jag utgått från guiden <a
+                    href="https://www.w3schools.com/howto/howto_css_fullscreen_video.asp" target="_blank"
+                    rel="noopener noreferrer">How To Create a Fullscreen Video Background hos
+                    W3Schools</a>. I HTML har jag använt elementet <code>&lt;video&gt;</code> med attributen
+                <code>autoplay</code>, <code>muted</code>, <code>loop</code> och <code>playsinline</code>. Det gör att
+                videon startar automatiskt utan ljud, upprepas sömlöst och spelas upp direkt i webbläsaren även på
+                mobila enheter.
+            </p>
+            <p>
+                Med CSS har jag använt <code>position: fixed</code>, <code>min-width: 100%</code>,
+                <code>min-height: 100%</code> och <code>object-fit: cover</code> för att låta videon fylla hela
+                webbläsarfönstret utan att förvrängas. Genom att sätta z-index: -1 ligger videon fast i bakgrunden medan
+                sidans meny och textinnehåll kan skrollas ovanpå i en mörk,
+                halvtransparent textruta som skapar bättre kontrast och läsbarhet. Utöver detta har jag lagt
+                till en pausknapp med JavaScript så att besökaren kan stoppa uppspelningen vid behov.
+            </p>
+        </section>
     </main>
 
     <footer>

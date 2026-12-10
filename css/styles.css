@@ -166,3 +166,18 @@ section code {
   font-size: 1rem;
   color: #f5f1e8;
 }
+
+/* mobil */
+@media (max-width: 768px) {
+  section {
+    column-count: 1;
+  }
+
+  img,
+  video {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+  }
+}
